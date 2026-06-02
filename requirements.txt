@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+numpy>=1.23.0
+opencv-python>=4.6.0
+pillow>=7.1.2
+ultralytics>=8.0.0
+pymavlink>=2.4.40,<3.0
+gmssl>=3.2.2,<4.0
+pyserial>=3.5,<4.0

@@ -1,0 +1,16 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.conda*/
+logs/
+image/result/
+models/*.pt
+*.log
+*.zip
+*.7z
+*.rar
+*.Zone.Identifier
+*:Zone.Identifier
+*Zone.Identifier*
